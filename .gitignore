@@ -10,6 +10,8 @@ credentials*
 .DS_Store
 catboost_info/
 modelos/
+.claude
+.vscode
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
